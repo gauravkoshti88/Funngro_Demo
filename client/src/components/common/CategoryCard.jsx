@@ -1,0 +1,9 @@
+export default function CategoryCard({ icon, title, description }) {
+  return (
+    <article className="category-card">
+      <div className="category-icon" aria-hidden="true">{icon}</div>
+      <h3>{title}</h3>
+      <p>{description}</p>
+    </article>
+  );
+}
